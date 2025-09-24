@@ -234,6 +234,7 @@ class Locality(models.Model):
 class Address(models.Model):
     street_number = models.CharField(max_length=20, blank=True)
     route = models.CharField(max_length=100, blank=True)
+    route2 = models.CharField(max_length=100, blank=True, help_text="Input your any apartment, unit, suite, or floor #")
     locality = models.ForeignKey(
         Locality,
         on_delete=models.CASCADE,
